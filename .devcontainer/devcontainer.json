@@ -1,0 +1,7 @@
+{
+  "name": "Template theme",
+  "dockerComposeFile": "../compose.yml",
+  "service": "preview",
+  "workspaceFolder": "/theme",
+  "forwardPorts": [8123]
+}
